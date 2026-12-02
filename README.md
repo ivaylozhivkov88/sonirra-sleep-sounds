@@ -33,37 +33,41 @@
 
 | | |
 |---|---|
-| **Sound mixer** | Blend up to three sounds and set each volume on its own |
-| **Sleep timer** | 15 to 90 minutes, with a gentle fade-out |
-| **Saved mixes** | Keep favourite combinations and load them with one tap |
-| **Sound library** | Rain, nature, white noise and focus sounds |
-| **Background play** | Keeps playing with the screen off or while using other apps |
-| **Premium** | Subscription removes ads |
+| **Moonlit Places** | Version 3.0 redesign: scenes for the night, with a Tonight, Library and You tab |
+| **Sound mixer** | 21 sounds and scenes blended with their own volumes: 3 at once free, 8 with PRO |
+| **Sleep timer** | 15, 30 and 60 minutes free; 90, up to 12 hours and endless with PRO; gentle 30 second fade |
+| **Saved mixes** | 12 ready-made mixes, plus your own favourites |
+| **Background play** | Seamless loops with the screen off, lock-screen controls and headphone handling |
+| **PRO** | Subscription or lifetime unlock, with an offline sound pack |
+| **Night Pass** | Watch one voluntary rewarded ad to unlock PRO for 6 hours |
+| **Languages** | English and Bulgarian |
 
 ## Engineering
 
 | Area | Approach |
 |---|---|
-| App | Kotlin, Jetpack Compose, Hilt, Room |
-| Audio | Media3 with background playback and fade transitions |
-| Backend | Firebase |
-| Monetisation | Google Play Billing subscription and ad mediation |
-| Release | Play Store listing, privacy policy and staged release notes kept with the project |
+| App | Kotlin, Jetpack Compose, Hilt, Room with exported schemas |
+| Audio | Media3, seamless loops, foreground service with MediaSession and audio focus |
+| Content | Firebase Storage streaming with an offline cache for the PRO pack |
+| Monetisation | Play Billing 8 (monthly, yearly with trial, lifetime) and consent-first ad mediation (Unity, Meta) |
+| Ads | Consent form before any ad, native ads, voluntary rewarded unlock, app-open ads with frequency caps |
+| Quality | Unit tests for billing rights, playback limits and offers; release builds with R8 |
+| Release | Play listing in two languages, privacy policy and Data safety kept with the project |
 
 ## Design language
 
 <table>
 <tr>
-<td bgcolor="#0A0E1A" width="110" align="center"><b><font color="#FFFFFF">#0A0E1A</font></b><br/><sub><font color="#FFFFFF">midnight</font></sub></td>
-<td bgcolor="#1A1F36" width="110" align="center"><b><font color="#FFFFFF">#1A1F36</font></b><br/><sub><font color="#FFFFFF">surface</font></sub></td>
-<td bgcolor="#6C8EF5" width="110" align="center"><b><font color="#FFFFFF">#6C8EF5</font></b><br/><sub><font color="#FFFFFF">soft blue</font></sub></td>
-<td bgcolor="#8B6CF5" width="110" align="center"><b><font color="#FFFFFF">#8B6CF5</font></b><br/><sub><font color="#FFFFFF">lavender</font></sub></td>
-<td bgcolor="#5DCAA5" width="110" align="center"><b>#5DCAA5</b><br/><sub>calm teal</sub></td>
-<td bgcolor="#E8A598" width="110" align="center"><b>#E8A598</b><br/><sub>warm peach</sub></td>
+<td bgcolor="#050816" width="110" align="center"><b><font color="#FFFFFF">#050816</font></b><br/><sub><font color="#FFFFFF">night</font></sub></td>
+<td bgcolor="#161E3A" width="110" align="center"><b><font color="#FFFFFF">#161E3A</font></b><br/><sub><font color="#FFFFFF">dusk blue</font></sub></td>
+<td bgcolor="#C9D1FF" width="110" align="center"><b>#C9D1FF</b><br/><sub>moon</sub></td>
+<td bgcolor="#B98CFF" width="110" align="center"><b>#B98CFF</b><br/><sub>dusk</sub></td>
+<td bgcolor="#6FE3C1" width="110" align="center"><b>#6FE3C1</b><br/><sub>aurora</sub></td>
+<td bgcolor="#FFC38A" width="110" align="center"><b>#FFC38A</b><br/><sub>ember</sub></td>
 </tr>
 </table>
 
-A dark, low-glare interface made for bedtime: deep midnight canvas, never pure white text, and accent colours used sparingly, with teal for nature and peach only for fire.
+Moonlit Places: a dark, low-glare interface for bedtime. Each sound family has its own scene gradient, the text is never pure white, and the warm ember tone is kept for fire.
 
 ---
 
