@@ -1,34 +1,51 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="SONIRRA - Sleep and Relax">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0A0E1A"/>
-      <stop offset="1" stop-color="#1A1F36"/>
+      <stop offset="0" stop-color="#050816"/>
+      <stop offset="0.6" stop-color="#0E1428"/>
+      <stop offset="1" stop-color="#1B1530"/>
     </linearGradient>
-    <radialGradient id="g" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#6C8EF5" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#6C8EF5" stop-opacity="0"/>
+    <radialGradient id="moon" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7C8BFF" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#7C8BFF" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="hill1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#222C52"/><stop offset="1" stop-color="#0E1428"/>
+    </linearGradient>
+    <linearGradient id="hill2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#161E3A"/><stop offset="1" stop-color="#070B18"/>
+    </linearGradient>
     <style>
       .t{font-family:'Segoe UI',Roboto,Arial,sans-serif}
-      .w{animation:w 4s ease-in-out infinite;transform-origin:center}
-      .w2{animation:w 4s ease-in-out infinite 1.3s}
-      .w3{animation:w 4s ease-in-out infinite 2.6s}
-      @keyframes w{0%,100%{opacity:.15}50%{opacity:.8}}
+      .tw{animation:tw 3.5s ease-in-out infinite}
+      .tw2{animation:tw 3.5s ease-in-out infinite 1.2s}
+      .tw3{animation:tw 3.5s ease-in-out infinite 2.3s}
+      .r{animation:r 5s ease-in-out infinite;transform-origin:930px 150px}
+      .r2{animation:r 5s ease-in-out infinite 1.6s;transform-origin:930px 150px}
+      @keyframes tw{0%,100%{opacity:.2}50%{opacity:.95}}
+      @keyframes r{0%{opacity:.5;transform:scale(.6)}100%{opacity:0;transform:scale(1.5)}}
     </style>
   </defs>
   <rect width="1200" height="360" fill="url(#bg)"/>
-  <circle cx="960" cy="180" r="260" fill="url(#g)"/>
-  <g fill="none" stroke-width="3">
-    <circle class="w" cx="960" cy="180" r="70" stroke="#6C8EF5"/>
-    <circle class="w2" cx="960" cy="180" r="110" stroke="#8B6CF5"/>
-    <circle class="w3" cx="960" cy="180" r="150" stroke="#5DCAA5"/>
+  <circle cx="930" cy="150" r="230" fill="url(#moon)"/>
+  <circle cx="930" cy="150" r="64" fill="#C9D1FF"/>
+  <circle cx="952" cy="136" r="56" fill="#0E1428" opacity="0.28"/>
+  <circle class="r" cx="930" cy="150" r="90" fill="none" stroke="#6FE3C1" stroke-width="2"/>
+  <circle class="r2" cx="930" cy="150" r="90" fill="none" stroke="#B98CFF" stroke-width="2"/>
+  <g fill="#E8ECFF">
+    <circle class="tw" cx="640" cy="52" r="2.2"/><circle class="tw2" cx="720" cy="110" r="1.8"/>
+    <circle class="tw3" cx="1100" cy="70" r="2.4"/><circle class="tw" cx="1150" cy="140" r="1.8"/>
+    <circle class="tw2" cx="560" cy="150" r="1.6"/><circle class="tw3" cx="800" cy="46" r="1.8"/>
+    <circle class="tw" cx="1040" cy="30" r="1.6"/><circle class="tw2" cx="90" cy="40" r="2"/>
   </g>
-  <circle cx="960" cy="180" r="26" fill="#6C8EF5"/>
-  <g fill="#E8EAF6" opacity="0.6">
-    <circle cx="80" cy="50" r="2"/><circle cx="420" cy="320" r="2"/><circle cx="640" cy="60" r="2.5"/><circle cx="1130" cy="60" r="2"/><circle cx="1150" cy="310" r="2"/>
+  <path d="M0 300 C180 250 340 285 520 262 C700 238 860 282 1040 255 C1120 244 1170 252 1200 258 L1200 360 L0 360 Z" fill="url(#hill1)"/>
+  <path d="M0 330 C220 300 420 336 640 316 C860 296 1020 330 1200 312 L1200 360 L0 360 Z" fill="url(#hill2)"/>
+  <circle cx="1010" cy="296" r="5" fill="#FFC38A"/><circle cx="1010" cy="296" r="16" fill="#FF9B5C" opacity="0.22"/>
+  <text x="70" y="140" class="t" font-size="92" font-weight="800" fill="#F2F4FF" letter-spacing="8">SONIRRA</text>
+  <text x="72" y="190" class="t" font-size="32" font-weight="500" fill="#C9D1FF">Sleep &amp; Relax</text>
+  <text x="72" y="238" class="t" font-size="24" fill="#B4BAD6">Moonlit places for sleep. 21 sounds, your own mix.</text>
+  <g class="t" font-size="16" font-weight="700">
+    <rect x="72" y="258" width="82" height="30" rx="15" fill="#6FE3C1" fill-opacity="0.16" stroke="#6FE3C1"/><text x="113" y="279" text-anchor="middle" fill="#6FE3C1">3.0 NEW</text>
+    <rect x="166" y="258" width="64" height="30" rx="15" fill="#B98CFF" fill-opacity="0.16" stroke="#B98CFF"/><text x="198" y="279" text-anchor="middle" fill="#B98CFF">EN | BG</text>
   </g>
-  <text x="70" y="150" class="t" font-size="92" font-weight="800" fill="#E8EAF6" letter-spacing="8">SONIRRA</text>
-  <text x="70" y="208" class="t" font-size="32" font-weight="500" fill="#6C8EF5">Sleep &amp; Relax</text>
-  <text x="70" y="268" class="t" font-size="24" fill="#888780">Mix up to three sounds. Set a timer. Drift off.</text>
-  <text x="70" y="304" class="t" font-size="20" fill="#4A5280">rain  ·  ocean  ·  fire  ·  white noise  ·  focus</text>
 </svg>
